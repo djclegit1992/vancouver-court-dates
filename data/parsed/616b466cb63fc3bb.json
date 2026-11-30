@@ -1,0 +1,28 @@
+{
+  "category_raw": "Registrars, Civil",
+  "content_hash": "4c72c00a4f464323bd5b6ef70d24f7c289a244d7ecb14dc461d295c3252d9e33",
+  "date_created": "2026-11-30T15:04",
+  "dates": [
+    "2026-12-07",
+    "2026-12-16",
+    "2026-12-18",
+    "2026-12-31"
+  ],
+  "dates_offered": 4,
+  "earliest_date": "2026-12-07",
+  "last_date": "2026-12-31",
+  "length": "Registrars",
+  "matter": "Civil",
+  "notes": [],
+  "parse_reason": null,
+  "parse_status": "PARSED",
+  "qualified_dates": [],
+  "schema": 2,
+  "slot_count": 4,
+  "unqualified_dates": [
+    "2026-12-07",
+    "2026-12-16",
+    "2026-12-18",
+    "2026-12-31"
+  ]
+}
