@@ -1,0 +1,22 @@
+{
+  "category_raw": "6-15 Days, Civil",
+  "content_hash": "2fc301cc32d25f9b8f24c1f1a971218e772b75035baa79812b7412d97fba8832",
+  "date_created": "2026-11-30T12:03",
+  "dates": [
+    "2028-04-24"
+  ],
+  "dates_offered": 1,
+  "earliest_date": "2028-04-24",
+  "last_date": "2028-04-24",
+  "length": "6-15 Days",
+  "matter": "Civil",
+  "notes": [],
+  "parse_reason": null,
+  "parse_status": "PARSED",
+  "qualified_dates": [],
+  "schema": 2,
+  "slot_count": 1,
+  "unqualified_dates": [
+    "2028-04-24"
+  ]
+}
