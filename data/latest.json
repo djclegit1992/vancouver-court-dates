@@ -44,7 +44,7 @@
         "2028-05-29"
       ],
       "dates_offered": 9,
-      "days_since_change": 3,
+      "days_since_change": 4,
       "earliest_date": "2028-01-04",
       "is_instruction": false,
       "kind": "pdf",
@@ -82,7 +82,7 @@
         "2028-04-24"
       ],
       "dates_offered": 13,
-      "days_since_change": 3,
+      "days_since_change": 4,
       "earliest_date": "2027-09-20",
       "is_instruction": false,
       "kind": "pdf",
@@ -163,7 +163,7 @@
         "2028-05-31"
       ],
       "dates_offered": 56,
-      "days_since_change": 3,
+      "days_since_change": 4,
       "earliest_date": "2028-01-10",
       "is_instruction": false,
       "kind": "pdf",
@@ -326,7 +326,7 @@
         "2028-05-31"
       ],
       "dates_offered": 138,
-      "days_since_change": 3,
+      "days_since_change": 4,
       "earliest_date": "2027-03-30",
       "is_instruction": false,
       "kind": "pdf",
@@ -553,7 +553,7 @@
         "2028-05-31"
       ],
       "dates_offered": 202,
-      "days_since_change": 3,
+      "days_since_change": 4,
       "earliest_date": "2027-03-08",
       "is_instruction": false,
       "kind": "pdf",
@@ -620,7 +620,7 @@
         "2028-05-31"
       ],
       "dates_offered": 42,
-      "days_since_change": 3,
+      "days_since_change": 4,
       "earliest_date": "2028-01-10",
       "is_instruction": false,
       "kind": "pdf",
@@ -747,7 +747,7 @@
         "2028-05-31"
       ],
       "dates_offered": 102,
-      "days_since_change": 3,
+      "days_since_change": 4,
       "earliest_date": "2027-03-30",
       "is_instruction": false,
       "kind": "pdf",
@@ -921,7 +921,7 @@
         "2028-05-31"
       ],
       "dates_offered": 149,
-      "days_since_change": 3,
+      "days_since_change": 4,
       "earliest_date": "2027-03-08",
       "is_instruction": false,
       "kind": "pdf",
@@ -960,7 +960,7 @@
         "2028-05-29"
       ],
       "dates_offered": 14,
-      "days_since_change": 3,
+      "days_since_change": 4,
       "earliest_date": "2028-01-10",
       "is_instruction": false,
       "kind": "pdf",
@@ -1024,7 +1024,7 @@
         "2028-05-29"
       ],
       "dates_offered": 34,
-      "days_since_change": 3,
+      "days_since_change": 4,
       "earliest_date": "2027-03-30",
       "is_instruction": false,
       "kind": "pdf",
@@ -1108,7 +1108,7 @@
         "2028-05-29"
       ],
       "dates_offered": 50,
-      "days_since_change": 3,
+      "days_since_change": 4,
       "earliest_date": "2027-03-08",
       "is_instruction": false,
       "kind": "pdf",
@@ -1235,7 +1235,7 @@
         "2028-05-29"
       ],
       "dates_offered": 37,
-      "days_since_change": 3,
+      "days_since_change": 4,
       "earliest_date": "2027-06-07",
       "is_instruction": false,
       "kind": "pdf",
@@ -2114,11 +2114,11 @@
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Trial%20Management%20Conference%20Available%20Dates.pdf"
     }
   ],
-  "generated_at": "2026-12-05T15:16:35+00:00",
+  "generated_at": "2026-12-05T16:16:35+00:00",
   "grid": {
     "as_at": "2026-12-05",
     "date_format": "YYYY-MM-DD",
-    "generated_at": "2026-12-05T15:16:35",
+    "generated_at": "2026-12-05T16:16:35",
     "grid": [
       {
         "cells": [
@@ -2336,7 +2336,7 @@
   "jurisdiction": "BC",
   "location_code": "VA",
   "location_name": "Vancouver",
-  "run_id": "20261205T151538Z",
+  "run_id": "20261205T161536Z",
   "source_url": "https://www.bccourts.ca/supreme_court/scheduling/index.aspx",
   "status_counts": {
     "UNCHANGED": 29
