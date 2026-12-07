@@ -1,0 +1,34 @@
+{
+  "category_raw": "6-15 Days, Family",
+  "content_hash": "1391dbe449af154a89124b5131e30fb88c6560c8f58e5fcfa82ea881fe6e50c9",
+  "date_created": "2026-12-07T11:03",
+  "dates": [
+    "2027-04-05",
+    "2028-02-22",
+    "2028-04-03",
+    "2028-04-10",
+    "2028-04-18",
+    "2028-05-08",
+    "2028-05-29"
+  ],
+  "dates_offered": 7,
+  "earliest_date": "2027-04-05",
+  "last_date": "2028-05-29",
+  "length": "6-15 Days",
+  "matter": "Family",
+  "notes": [],
+  "parse_reason": null,
+  "parse_status": "PARSED",
+  "qualified_dates": [],
+  "schema": 2,
+  "slot_count": 7,
+  "unqualified_dates": [
+    "2027-04-05",
+    "2028-02-22",
+    "2028-04-03",
+    "2028-04-10",
+    "2028-04-18",
+    "2028-05-08",
+    "2028-05-29"
+  ]
+}
