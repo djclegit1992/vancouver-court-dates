@@ -1,0 +1,36 @@
+{
+  "category_raw": "Bankruptcy Discharge, Civil",
+  "content_hash": "a74d037a27edab11cc6c6300c5b768ac91b6baf8559bc1234c659aae37862bc9",
+  "date_created": "2026-12-08T11:04",
+  "dates": [
+    "2027-01-13",
+    "2027-01-27",
+    "2027-02-10",
+    "2027-02-17",
+    "2027-03-03",
+    "2027-03-10",
+    "2027-04-14",
+    "2027-04-21"
+  ],
+  "dates_offered": 8,
+  "earliest_date": "2027-01-13",
+  "last_date": "2027-04-21",
+  "length": "Bankruptcy Discharge",
+  "matter": "Civil",
+  "notes": [],
+  "parse_reason": null,
+  "parse_status": "PARSED",
+  "qualified_dates": [],
+  "schema": 2,
+  "slot_count": 8,
+  "unqualified_dates": [
+    "2027-01-13",
+    "2027-01-27",
+    "2027-02-10",
+    "2027-02-17",
+    "2027-03-03",
+    "2027-03-10",
+    "2027-04-14",
+    "2027-04-21"
+  ]
+}
