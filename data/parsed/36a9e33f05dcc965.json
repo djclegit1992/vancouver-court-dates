@@ -1,0 +1,24 @@
+{
+  "category_raw": "Registar, Civil",
+  "content_hash": "89ef8038de7f95d36dad1c7d6826d67aae1a90bab970c0bc98ad8019dee1a7d2",
+  "date_created": "2026-12-14T15:04",
+  "dates": [
+    "2027-01-04",
+    "2027-01-06"
+  ],
+  "dates_offered": 2,
+  "earliest_date": "2027-01-04",
+  "last_date": "2027-01-06",
+  "length": "Registar",
+  "matter": "Civil",
+  "notes": [],
+  "parse_reason": null,
+  "parse_status": "PARSED",
+  "qualified_dates": [],
+  "schema": 2,
+  "slot_count": 2,
+  "unqualified_dates": [
+    "2027-01-04",
+    "2027-01-06"
+  ]
+}
