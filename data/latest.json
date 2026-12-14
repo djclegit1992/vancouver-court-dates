@@ -6,8 +6,8 @@
   "documents": [
     {
       "category": "16+ Days, Civil",
-      "court_last_modified": "Mon, 14 Dec 2026 18:04:00 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:47 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [],
       "dates_offered": 0,
       "days_since_change": 4,
@@ -22,7 +22,7 @@
       "previous_earliest_date": "2028-01-24",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 34897,
+      "size_bytes": 35238,
       "slug": "16-day-over-civil-trials",
       "status": "REEXPORTED",
       "title": "16 Day & Over Civil Trials",
@@ -30,8 +30,8 @@
     },
     {
       "category": "16+ Days, Family",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:58 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:46 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2028-01-04",
         "2028-01-10",
@@ -56,7 +56,7 @@
       "previous_earliest_date": "2027-09-13",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 37029,
+      "size_bytes": 37013,
       "slug": "16-day-over-family-trials",
       "status": "REEXPORTED",
       "title": "16 Day & Over Family Trials",
@@ -64,8 +64,8 @@
     },
     {
       "category": "16+ Days, MVA",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:57 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:45 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2027-09-20",
         "2027-10-12",
@@ -94,7 +94,7 @@
       "previous_earliest_date": "2027-06-14",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 38711,
+      "size_bytes": 38694,
       "slug": "16-day-over-mva-trials",
       "status": "REEXPORTED",
       "title": "16 Day & Over MVA Trials",
@@ -102,8 +102,8 @@
     },
     {
       "category": "2 Days, Civil",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:39 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:28 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2028-01-10",
         "2028-01-11",
@@ -175,7 +175,7 @@
       "previous_earliest_date": "2027-05-06",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 38789,
+      "size_bytes": 38780,
       "slug": "2-day-civil-trials",
       "status": "REEXPORTED",
       "title": "2 Day Civil Trials",
@@ -183,8 +183,8 @@
     },
     {
       "category": "2 Days, Family",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:40 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:29 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2027-03-30",
         "2027-03-31",
@@ -338,7 +338,7 @@
       "previous_earliest_date": "2027-02-16",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 42038,
+      "size_bytes": 42019,
       "slug": "2-day-family-trials",
       "status": "REEXPORTED",
       "title": "2 Day Family Trials",
@@ -346,8 +346,8 @@
     },
     {
       "category": "2 Days, MVA",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:48 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:36 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2027-03-08",
         "2027-03-09",
@@ -565,7 +565,7 @@
       "previous_earliest_date": "2027-02-08",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 44574,
+      "size_bytes": 44558,
       "slug": "2-day-mva-trials",
       "status": "REEXPORTED",
       "title": "2 Day MVA Trials",
@@ -573,8 +573,8 @@
     },
     {
       "category": "3 Days, Civil",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:41 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:31 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2028-01-10",
         "2028-01-11",
@@ -632,7 +632,7 @@
       "previous_earliest_date": "2027-06-02",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 38339,
+      "size_bytes": 38323,
       "slug": "3-day-civil-trials",
       "status": "REEXPORTED",
       "title": "3 Day Civil Trials",
@@ -640,8 +640,8 @@
     },
     {
       "category": "3 Days, Family",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:38 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:26 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2027-03-30",
         "2027-03-31",
@@ -759,7 +759,7 @@
       "previous_earliest_date": "2027-02-16",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 40930,
+      "size_bytes": 40918,
       "slug": "3-day-family-trials",
       "status": "REEXPORTED",
       "title": "3 Day Family Trials",
@@ -767,8 +767,8 @@
     },
     {
       "category": "3 Days, MVA",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:52 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:40 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2027-03-08",
         "2027-03-09",
@@ -933,7 +933,7 @@
       "previous_earliest_date": "2027-02-08",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 43092,
+      "size_bytes": 43086,
       "slug": "3-day-mva-trials",
       "status": "REEXPORTED",
       "title": "3 Day MVA Trials",
@@ -941,8 +941,8 @@
     },
     {
       "category": "4-5 Days, Civil",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:36 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:25 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2028-01-10",
         "2028-01-24",
@@ -977,7 +977,7 @@
         "2028-04-18"
       ],
       "readable": true,
-      "size_bytes": 38394,
+      "size_bytes": 38378,
       "slug": "4-5-day-civil-trials",
       "status": "REEXPORTED",
       "title": "4-5 Day Civil Trials",
@@ -985,8 +985,8 @@
     },
     {
       "category": "4-5 Days, Family",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:35 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:24 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2027-03-30",
         "2027-08-03",
@@ -1045,7 +1045,7 @@
         "2028-04-18"
       ],
       "readable": true,
-      "size_bytes": 40388,
+      "size_bytes": 40360,
       "slug": "4-5-day-family-trials",
       "status": "REEXPORTED",
       "title": "4-5 Day Family Trials",
@@ -1053,8 +1053,8 @@
     },
     {
       "category": "4-5 Days, MVA",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:49 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:38 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2027-03-08",
         "2027-03-30",
@@ -1130,7 +1130,7 @@
         "2028-04-18"
       ],
       "readable": true,
-      "size_bytes": 41462,
+      "size_bytes": 41444,
       "slug": "4-5-day-mva-trials",
       "status": "REEXPORTED",
       "title": "4-5 Day MVA Trials",
@@ -1138,8 +1138,8 @@
     },
     {
       "category": "6-15 Days, Civil",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:47 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:35 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [],
       "dates_offered": 0,
       "days_since_change": 0,
@@ -1154,7 +1154,7 @@
       "previous_earliest_date": "2028-02-22",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 35513,
+      "size_bytes": 35857,
       "slug": "6-15-day-civil-trials",
       "status": "REEXPORTED",
       "title": "6-15 Day Civil Trials",
@@ -1162,8 +1162,8 @@
     },
     {
       "category": "6-15 Days, Family",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:34 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:23 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2028-01-04",
         "2028-02-22",
@@ -1187,7 +1187,7 @@
       "previous_earliest_date": "2028-02-22",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 37463,
+      "size_bytes": 37438,
       "slug": "6-15-day-family-trials",
       "status": "REEXPORTED",
       "title": "6-15 Day Family Trials",
@@ -1195,8 +1195,8 @@
     },
     {
       "category": "6-15 Days, MVA",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:51 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:39 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2027-06-07",
         "2027-06-14",
@@ -1248,7 +1248,7 @@
       "previous_earliest_date": "2027-05-03",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 41237,
+      "size_bytes": 41219,
       "slug": "6-15-day-mva-trials",
       "status": "REEXPORTED",
       "title": "6-15 Day MVA Trials",
@@ -1256,8 +1256,8 @@
     },
     {
       "category": "Bankruptcy Discharge, Civil",
-      "court_last_modified": "Mon, 14 Dec 2026 18:04:05 GMT",
-      "date_created": "2026-12-14T11:04",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:53 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2027-01-13",
         "2027-01-27",
@@ -1269,7 +1269,7 @@
         "2027-04-21"
       ],
       "dates_offered": 8,
-      "days_since_change": 5,
+      "days_since_change": 6,
       "earliest_date": "2027-01-13",
       "is_instruction": false,
       "kind": "pdf",
@@ -1281,7 +1281,7 @@
       "previous_earliest_date": "2026-12-09",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 49868,
+      "size_bytes": 49852,
       "slug": "bankruptcy-discharge",
       "status": "REEXPORTED",
       "title": "Bankruptcy Discharge",
@@ -1337,8 +1337,8 @@
     },
     {
       "category": "CPC, Civil",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:44 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:33 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2027-01-05",
         "2027-01-06",
@@ -1425,7 +1425,7 @@
       "previous_earliest_date": "2027-01-04",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 59223,
+      "size_bytes": 59206,
       "slug": "case-planning-conference-available-dates",
       "status": "REEXPORTED",
       "title": "Case Planning Conference Available Dates",
@@ -1433,8 +1433,8 @@
     },
     {
       "category": "Long Chambers, Civil",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:53 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:41 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [],
       "dates_offered": 0,
       "days_since_change": 39,
@@ -1449,7 +1449,7 @@
       "previous_earliest_date": "2026-10-21",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 35819,
+      "size_bytes": 36165,
       "slug": "civil-lengthy-chambers-available-dates",
       "status": "REEXPORTED",
       "title": "Civil Lengthy Chambers Available Dates",
@@ -1457,8 +1457,8 @@
     },
     {
       "category": "Long Chambers, Family",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:55 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:42 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [],
       "dates_offered": 0,
       "days_since_change": 139,
@@ -1473,7 +1473,7 @@
       "previous_earliest_date": null,
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 35973,
+      "size_bytes": 36318,
       "slug": "family-lengthy-chambers-available-dates",
       "status": "REEXPORTED",
       "title": "Family Lengthy Chambers Available Dates",
@@ -1481,8 +1481,8 @@
     },
     {
       "category": "JCC, Family",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:45 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:34 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2027-01-05",
         "2027-01-06",
@@ -1560,11 +1560,11 @@
         "2027-04-28"
       ],
       "dates_offered": 74,
-      "days_since_change": 2,
+      "days_since_change": 0,
       "earliest_date": "2027-01-05",
       "is_instruction": false,
       "kind": "pdf",
-      "last_changed": "2026-12-12T00:16:38+00:00",
+      "last_changed": "2026-12-14T19:16:35+00:00",
       "last_date": "2027-04-28",
       "notes": [],
       "parse_status": "PARSED",
@@ -1572,16 +1572,16 @@
       "previous_earliest_date": "2027-01-04",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 61733,
+      "size_bytes": 61701,
       "slug": "judicial-case-conference-available-dates",
-      "status": "REEXPORTED",
+      "status": "UPDATED",
       "title": "Judicial Case Conference Available Dates",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Judicial%20Case%20Conference%20Available%20Dates.pdf"
     },
     {
       "category": "Registar, Civil",
-      "court_last_modified": "Mon, 14 Dec 2026 18:04:01 GMT",
-      "date_created": "2026-12-14T11:04",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:49 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2027-01-04",
         "2027-01-06",
@@ -1600,7 +1600,7 @@
       "previous_earliest_date": "2026-12-11",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 32517,
+      "size_bytes": 32854,
       "slug": "one-day-over-registrar-dates",
       "status": "REEXPORTED",
       "title": "One Day & Over Registrar Dates",
@@ -1608,10 +1608,10 @@
     },
     {
       "category": "PHC, Civil",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:56 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:43 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
-        "2027-01-29",
+        "2027-01-13",
         "2027-02-08",
         "2027-04-12",
         "2027-04-13",
@@ -1627,27 +1627,27 @@
       ],
       "dates_offered": 13,
       "days_since_change": 0,
-      "earliest_date": "2027-01-29",
+      "earliest_date": "2027-01-13",
       "is_instruction": false,
       "kind": "pdf",
-      "last_changed": "2026-12-14T17:16:39+00:00",
+      "last_changed": "2026-12-14T19:16:35+00:00",
       "last_date": "2027-04-28",
       "notes": [],
       "parse_status": "PARSED",
       "possibly_stale": false,
-      "previous_earliest_date": "2027-01-28",
+      "previous_earliest_date": "2027-01-29",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 57288,
+      "size_bytes": 57272,
       "slug": "pre-hearing-conference-available",
-      "status": "REEXPORTED",
+      "status": "UPDATED",
       "title": "Pre Hearing Conference Available",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Pre%20Hearing%20Conference%20Available.pdf"
     },
     {
       "category": "PTC Criminal, Criminal",
-      "court_last_modified": "Mon, 14 Dec 2026 18:04:04 GMT",
-      "date_created": "2026-12-14T11:04",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:52 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2026-12-16",
         "2026-12-17",
@@ -1782,7 +1782,7 @@
       "previous_earliest_date": "2026-12-15",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 52035,
+      "size_bytes": 52028,
       "slug": "pre-trial-conference-available-dates",
       "status": "REEXPORTED",
       "title": "Pre-Trial Conference Available Dates",
@@ -1790,8 +1790,8 @@
     },
     {
       "category": "Registrars, Civil",
-      "court_last_modified": "Mon, 14 Dec 2026 18:04:03 GMT",
-      "date_created": "2026-12-14T11:04",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:50 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2027-01-04",
         "2027-01-06",
@@ -1834,7 +1834,7 @@
       "earliest_date": "2027-01-04",
       "is_instruction": false,
       "kind": "pdf",
-      "last_changed": "2026-12-14T16:16:41+00:00",
+      "last_changed": "2026-12-14T19:16:35+00:00",
       "last_date": "2027-04-29",
       "notes": [],
       "parse_status": "PARSED",
@@ -1842,16 +1842,16 @@
       "previous_earliest_date": "2026-12-16",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 50854,
+      "size_bytes": 50841,
       "slug": "registrar-available-dates",
-      "status": "REEXPORTED",
+      "status": "UPDATED",
       "title": "Registrar Available Dates",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Registrar%20Available%20Dates.pdf"
     },
     {
       "category": "Summary Conviction Appeal, Criminal",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:42 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:32 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2026-12-16",
         "2027-01-06",
@@ -1924,11 +1924,11 @@
         "2027-12-17"
       ],
       "dates_offered": 69,
-      "days_since_change": 2,
+      "days_since_change": 0,
       "earliest_date": "2026-12-16",
       "is_instruction": false,
       "kind": "pdf",
-      "last_changed": "2026-12-12T00:16:38+00:00",
+      "last_changed": "2026-12-14T19:16:35+00:00",
       "last_date": "2027-12-17",
       "notes": [],
       "parse_status": "PARSED",
@@ -1936,9 +1936,9 @@
       "previous_earliest_date": "2026-12-11",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 60620,
+      "size_bytes": 60606,
       "slug": "sca-available-dates",
-      "status": "REEXPORTED",
+      "status": "UPDATED",
       "title": "SCA Available Dates",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/SCA%20Available%20Dates.pdf"
     },
@@ -1968,8 +1968,8 @@
     },
     {
       "category": "TMC, Civil",
-      "court_last_modified": "Mon, 14 Dec 2026 18:03:43 GMT",
-      "date_created": "2026-12-14T11:03",
+      "court_last_modified": "Mon, 14 Dec 2026 19:03:32 GMT",
+      "date_created": "2026-12-14T12:03",
       "dates": [
         "2027-01-05",
         "2027-01-06",
@@ -2047,18 +2047,18 @@
       "previous_earliest_date": "2027-01-04",
       "qualified_dates": [],
       "readable": true,
-      "size_bytes": 60534,
+      "size_bytes": 60524,
       "slug": "trial-management-conference-available-dates",
       "status": "REEXPORTED",
       "title": "Trial Management Conference Available Dates",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Trial%20Management%20Conference%20Available%20Dates.pdf"
     }
   ],
-  "generated_at": "2026-12-14T18:16:32+00:00",
+  "generated_at": "2026-12-14T19:16:35+00:00",
   "grid": {
     "as_at": "2026-12-14",
     "date_format": "YYYY-MM-DD",
-    "generated_at": "2026-12-14T18:16:32",
+    "generated_at": "2026-12-14T19:16:35",
     "grid": [
       {
         "cells": [
@@ -2276,11 +2276,12 @@
   "jurisdiction": "BC",
   "location_code": "VA",
   "location_name": "Vancouver",
-  "run_id": "20261214T181531Z",
+  "run_id": "20261214T191534Z",
   "source_url": "https://www.bccourts.ca/supreme_court/scheduling/index.aspx",
   "status_counts": {
-    "REEXPORTED": 26,
-    "UNCHANGED": 3
+    "REEXPORTED": 22,
+    "UNCHANGED": 3,
+    "UPDATED": 4
   },
   "timezone": "America/Vancouver"
 }
