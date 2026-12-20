@@ -10,7 +10,7 @@
       "date_created": "2026-12-18T17:03",
       "dates": [],
       "dates_offered": 0,
-      "days_since_change": 1,
+      "days_since_change": 2,
       "earliest_date": null,
       "is_instruction": false,
       "kind": "pdf",
@@ -984,7 +984,7 @@
         "2028-05-08"
       ],
       "dates_offered": 2,
-      "days_since_change": 0,
+      "days_since_change": 1,
       "earliest_date": "2028-04-10",
       "is_instruction": false,
       "kind": "pdf",
@@ -1349,7 +1349,7 @@
         "2027-04-28"
       ],
       "dates_offered": 72,
-      "days_since_change": 0,
+      "days_since_change": 1,
       "earliest_date": "2027-01-05",
       "is_instruction": false,
       "kind": "pdf",
@@ -1546,7 +1546,7 @@
         "2027-06-30"
       ],
       "dates_offered": 116,
-      "days_since_change": 1,
+      "days_since_change": 2,
       "earliest_date": "2027-01-04",
       "is_instruction": false,
       "kind": "pdf",
@@ -1605,7 +1605,7 @@
         "2027-04-29"
       ],
       "dates_offered": 34,
-      "days_since_change": 0,
+      "days_since_change": 1,
       "earliest_date": "2027-01-04",
       "is_instruction": false,
       "kind": "pdf",
@@ -1806,7 +1806,7 @@
         "2027-04-29"
       ],
       "dates_offered": 59,
-      "days_since_change": 0,
+      "days_since_change": 1,
       "earliest_date": "2027-01-05",
       "is_instruction": false,
       "kind": "pdf",
@@ -1825,11 +1825,11 @@
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Trial%20Management%20Conference%20Available%20Dates.pdf"
     }
   ],
-  "generated_at": "2026-12-19T22:16:32+00:00",
+  "generated_at": "2026-12-20T00:16:32+00:00",
   "grid": {
-    "as_at": "2026-12-19",
+    "as_at": "2026-12-20",
     "date_format": "YYYY-MM-DD",
-    "generated_at": "2026-12-19T22:16:32",
+    "generated_at": "2026-12-20T00:16:32",
     "grid": [
       {
         "cells": [
@@ -1841,7 +1841,7 @@
             "length": "2 Days",
             "length_label": "2 days",
             "state": "available",
-            "wait_days": 387
+            "wait_days": 386
           },
           {
             "band": "months",
@@ -1851,7 +1851,7 @@
             "length": "3 Days",
             "length_label": "3 days",
             "state": "available",
-            "wait_days": 387
+            "wait_days": 386
           },
           {
             "band": "months",
@@ -1866,8 +1866,8 @@
             ],
             "qualified_dates": 2,
             "state": "available",
-            "unqualified_wait_days": 387,
-            "wait_days": 387
+            "unqualified_wait_days": 386,
+            "wait_days": 386
           },
           {
             "length": "6-15 Days",
@@ -1896,7 +1896,7 @@
             "length": "2 Days",
             "length_label": "2 days",
             "state": "available",
-            "wait_days": 102
+            "wait_days": 101
           },
           {
             "band": "months",
@@ -1906,7 +1906,7 @@
             "length": "3 Days",
             "length_label": "3 days",
             "state": "available",
-            "wait_days": 102
+            "wait_days": 101
           },
           {
             "band": "months",
@@ -1921,8 +1921,8 @@
             ],
             "qualified_dates": 5,
             "state": "available",
-            "unqualified_wait_days": 247,
-            "wait_days": 227
+            "unqualified_wait_days": 246,
+            "wait_days": 226
           },
           {
             "band": "months",
@@ -1932,7 +1932,7 @@
             "length": "6-15 Days",
             "length_label": "6-15 days",
             "state": "available",
-            "wait_days": 478
+            "wait_days": 477
           },
           {
             "band": "months",
@@ -1942,7 +1942,7 @@
             "length": "16+ Days",
             "length_label": "16+ days",
             "state": "available",
-            "wait_days": 381
+            "wait_days": 380
           }
         ],
         "earliest_in_row": "2027-03-31",
@@ -1959,7 +1959,7 @@
             "length": "2 Days",
             "length_label": "2 days",
             "state": "available",
-            "wait_days": 79
+            "wait_days": 78
           },
           {
             "band": "months",
@@ -1969,7 +1969,7 @@
             "length": "3 Days",
             "length_label": "3 days",
             "state": "available",
-            "wait_days": 79
+            "wait_days": 78
           },
           {
             "band": "months",
@@ -1984,8 +1984,8 @@
             ],
             "qualified_dates": 6,
             "state": "available",
-            "unqualified_wait_days": 79,
-            "wait_days": 79
+            "unqualified_wait_days": 78,
+            "wait_days": 78
           },
           {
             "band": "months",
@@ -1995,7 +1995,7 @@
             "length": "6-15 Days",
             "length_label": "6-15 days",
             "state": "available",
-            "wait_days": 191
+            "wait_days": 190
           },
           {
             "band": "months",
@@ -2005,7 +2005,7 @@
             "length": "16+ Days",
             "length_label": "16+ days",
             "state": "available",
-            "wait_days": 297
+            "wait_days": 296
           }
         ],
         "earliest_in_row": "2027-03-08",
@@ -2038,8 +2038,8 @@
     "summary": {
       "cells_available": 13,
       "cells_total": 15,
-      "longest_wait_days": 478,
-      "shortest_wait_days": 79
+      "longest_wait_days": 477,
+      "shortest_wait_days": 78
     },
     "timezone": "America/Vancouver"
   },
@@ -2047,7 +2047,7 @@
   "jurisdiction": "BC",
   "location_code": "VA",
   "location_name": "Vancouver",
-  "run_id": "20261219T221534Z",
+  "run_id": "20261220T001535Z",
   "source_url": "https://www.bccourts.ca/supreme_court/scheduling/index.aspx",
   "status_counts": {
     "UNCHANGED": 29
