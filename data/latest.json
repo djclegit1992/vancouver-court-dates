@@ -44,7 +44,7 @@
         "2028-05-29"
       ],
       "dates_offered": 9,
-      "days_since_change": 18,
+      "days_since_change": 19,
       "earliest_date": "2028-01-04",
       "is_instruction": false,
       "kind": "pdf",
@@ -162,7 +162,7 @@
         "2028-05-31"
       ],
       "dates_offered": 56,
-      "days_since_change": 18,
+      "days_since_change": 19,
       "earliest_date": "2028-01-10",
       "is_instruction": false,
       "kind": "pdf",
@@ -528,7 +528,7 @@
         "2028-05-31"
       ],
       "dates_offered": 42,
-      "days_since_change": 18,
+      "days_since_change": 19,
       "earliest_date": "2028-01-10",
       "is_instruction": false,
       "kind": "pdf",
@@ -800,7 +800,7 @@
         "2028-05-29"
       ],
       "dates_offered": 14,
-      "days_since_change": 18,
+      "days_since_change": 19,
       "earliest_date": "2028-01-10",
       "is_instruction": false,
       "kind": "pdf",
@@ -1825,11 +1825,11 @@
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Trial%20Management%20Conference%20Available%20Dates.pdf"
     }
   ],
-  "generated_at": "2026-12-20T15:16:29+00:00",
+  "generated_at": "2026-12-20T16:16:30+00:00",
   "grid": {
     "as_at": "2026-12-20",
     "date_format": "YYYY-MM-DD",
-    "generated_at": "2026-12-20T15:16:29",
+    "generated_at": "2026-12-20T16:16:31",
     "grid": [
       {
         "cells": [
@@ -2047,7 +2047,7 @@
   "jurisdiction": "BC",
   "location_code": "VA",
   "location_name": "Vancouver",
-  "run_id": "20261220T151530Z",
+  "run_id": "20261220T161532Z",
   "source_url": "https://www.bccourts.ca/supreme_court/scheduling/index.aspx",
   "status_counts": {
     "UNCHANGED": 29
