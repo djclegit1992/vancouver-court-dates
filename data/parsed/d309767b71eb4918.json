@@ -1,0 +1,24 @@
+{
+  "category_raw": "PHC, Civil",
+  "content_hash": "a75c271bc38b9f7030e97806c0f8fe8ad6c83cb64afc8aafa39877986399879b",
+  "date_created": "2026-12-22T14:03",
+  "dates": [
+    "2027-04-20",
+    "2027-04-21"
+  ],
+  "dates_offered": 2,
+  "earliest_date": "2027-04-20",
+  "last_date": "2027-04-21",
+  "length": "PHC",
+  "matter": "Civil",
+  "notes": [],
+  "parse_reason": null,
+  "parse_status": "PARSED",
+  "qualified_dates": [],
+  "schema": 2,
+  "slot_count": 2,
+  "unqualified_dates": [
+    "2027-04-20",
+    "2027-04-21"
+  ]
+}
