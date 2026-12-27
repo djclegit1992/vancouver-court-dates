@@ -1822,11 +1822,11 @@
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Trial%20Management%20Conference%20Available%20Dates.pdf"
     }
   ],
-  "generated_at": "2026-12-27T17:47:46+00:00",
+  "generated_at": "2026-12-27T18:16:28+00:00",
   "grid": {
     "as_at": "2026-12-27",
     "date_format": "YYYY-MM-DD",
-    "generated_at": "2026-12-27T17:47:46",
+    "generated_at": "2026-12-27T18:16:28",
     "grid": [
       {
         "cells": [
@@ -2044,7 +2044,7 @@
   "jurisdiction": "BC",
   "location_code": "VA",
   "location_name": "Vancouver",
-  "run_id": "20261227T174647Z",
+  "run_id": "20261227T181529Z",
   "source_url": "https://www.bccourts.ca/supreme_court/scheduling/index.aspx",
   "status_counts": {
     "UNCHANGED": 29
