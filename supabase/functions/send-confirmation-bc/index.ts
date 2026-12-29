@@ -276,6 +276,22 @@ async function markSent(id: number) {
   }
 }
 
+// The request is trusted for one thing only: which row. The address and the
+// hearing come from the database, so nobody can use this URL to send their
+// own text or reach an address that never signed up.
+async function loadRow(id: number): Promise<Row | null> {
+  const r = await fetch(
+    `${SUPABASE_URL}/rest/v1/court_alerts?id=eq.${id}&select=*`,
+    {
+      headers: { apikey: SERVICE_KEY, Authorization: `Bearer ${SERVICE_KEY}` },
+      signal: AbortSignal.timeout(10000),
+    },
+  );
+  if (!r.ok) throw new Error(`could not read row ${id}: ${r.status}`);
+  const rows = await r.json();
+  return rows[0] ?? null;
+}
+
 Deno.serve(async (req: Request) => {
   if (req.method !== "POST") return json(405, { error: "POST only" });
 
@@ -297,25 +313,32 @@ Deno.serve(async (req: Request) => {
   // The Postgres trigger sends {"record": {...}}, matching the
   // Winnipeg convention. The backstop in alerts.py sends the same
   // shape. A bare row is accepted too, so a hand-run curl works.
-  let row: Row;
+  let id = 0;
   try {
     const parsed = await req.json();
-    row = (parsed && parsed.record) ? parsed.record : parsed;
+    id = Number((parsed?.record ?? parsed)?.id ?? 0);
   } catch (_e) {
     return json(400, { error: "bad json" });
   }
+  if (!Number.isInteger(id) || id <= 0) return json(400, { error: "need id" });
 
-  if (!row || !row.id || !row.email || !row.hearing_code) {
-    return json(400, { error: "need id, email and hearing_code" });
+  let found: Row | null;
+  try {
+    found = await loadRow(id);
+  } catch (e) {
+    console.error("lookup failed", e);
+    return json(500, { error: String(e) });
   }
+  if (!found) return json(404, { error: "no such sign-up" });
+  const row: Row = found;
 
   // Only ever act on this tool's rows. The Winnipeg trigger has its own
   // function, and crossing them would send the wrong copy from the
   // wrong Postmark stream.
-  if (row.jurisdiction && row.jurisdiction !== JURISDICTION) {
+  if (row.jurisdiction !== JURISDICTION) {
     return json(400, { error: "wrong jurisdiction" });
   }
-  if (row.location_code && row.location_code !== LOCATION_CODE) {
+  if (row.location_code !== LOCATION_CODE) {
     return json(400, { error: "wrong location" });
   }
 
