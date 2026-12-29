@@ -35,6 +35,7 @@ Safety properties, in order of how much damage their absence would do:
 
 import json
 import os
+import re
 import sys
 import time
 from datetime import date, datetime, timedelta, timezone
@@ -110,8 +111,19 @@ def now_utc():
     return datetime.now(timezone.utc)
 
 
+# This repository is public, so its workflow logs are too. No email
+# address may ever be printed. Log lines name a row by its id, and this
+# also strips any address that arrives inside an error message, because
+# Postmark quotes the recipient back when it refuses one.
+EMAIL_RE = re.compile(r"[^\s@<>\"',;:()]+@[^\s@<>\"',;:()]+")
+
+
+def redact(text):
+    return EMAIL_RE.sub("[email]", str(text))
+
+
 def log(msg):
-    print(msg)
+    print(redact(msg))
 
 
 def weekday_of(iso):
@@ -492,7 +504,7 @@ def main():
         slug = sub.get("hearing_code")
         doc = docs.get(slug)
         ok, matched, reason = qualifies(sub, doc)
-        who = "%s -> %s" % (sub.get("email"), slug)
+        who = "id %s -> %s" % (sub.get("id"), slug)
 
         if not ok:
             skipped += 1
@@ -547,7 +559,8 @@ def main():
         good, detail = send_email(sub["email"], subject,
                                   confirm_body(sub, doc))
         if not good:
-            log("   FAIL  confirmation to %s: %s" % (sub.get("email"), detail))
+            log("   FAIL  confirmation for id %s: %s"
+                % (sub.get("id"), detail))
             continue
         try:
             mark(sub["id"], {"confirmation_sent_at": now_utc().isoformat()})
