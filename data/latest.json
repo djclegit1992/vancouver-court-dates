@@ -24,7 +24,7 @@
       "readable": true,
       "size_bytes": 34167,
       "slug": "16-day-over-civil-trials",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "16 Day & Over Civil Trials",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/16%20Day%20&%20Over%20Civil%20Trials.pdf"
     },
@@ -45,7 +45,7 @@
         "2028-05-29"
       ],
       "dates_offered": 10,
-      "days_since_change": 7,
+      "days_since_change": 8,
       "earliest_date": "2028-01-04",
       "is_instruction": false,
       "kind": "pdf",
@@ -59,7 +59,7 @@
       "readable": true,
       "size_bytes": 37031,
       "slug": "16-day-over-family-trials",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "16 Day & Over Family Trials",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/16%20Day%20&%20Over%20Family%20Trials.pdf"
     },
@@ -96,13 +96,13 @@
       "readable": true,
       "size_bytes": 38497,
       "slug": "16-day-over-mva-trials",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "16 Day & Over MVA Trials",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/16%20Day%20&%20Over%20MVA%20Trials.pdf"
     },
     {
       "category": "2 Days, Civil",
-      "court_last_modified": "Tue, 29 Dec 2026 18:03:40 GMT",
+      "court_last_modified": "Tue, 29 Dec 2026 18:03:50 GMT",
       "date_created": "2026-12-29T11:03",
       "dates": [
         "2028-01-10",
@@ -177,7 +177,7 @@
       "readable": true,
       "size_bytes": 38795,
       "slug": "2-day-civil-trials",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "2 Day Civil Trials",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/2%20Day%20Civil%20Trials.pdf"
     },
@@ -326,7 +326,7 @@
         "2028-05-31"
       ],
       "dates_offered": 138,
-      "days_since_change": 5,
+      "days_since_change": 6,
       "earliest_date": "2027-03-30",
       "is_instruction": false,
       "kind": "pdf",
@@ -340,7 +340,7 @@
       "readable": true,
       "size_bytes": 42039,
       "slug": "2-day-family-trials",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "2 Day Family Trials",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/2%20Day%20Family%20Trials.pdf"
     },
@@ -477,7 +477,7 @@
       "readable": true,
       "size_bytes": 43048,
       "slug": "2-day-mva-trials",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "2 Day MVA Trials",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/2%20Day%20MVA%20Trials.pdf"
     },
@@ -544,7 +544,7 @@
       "readable": true,
       "size_bytes": 38348,
       "slug": "3-day-civil-trials",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "3 Day Civil Trials",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/3%20Day%20Civil%20Trials.pdf"
     },
@@ -657,7 +657,7 @@
         "2028-05-31"
       ],
       "dates_offered": 102,
-      "days_since_change": 5,
+      "days_since_change": 6,
       "earliest_date": "2027-03-30",
       "is_instruction": false,
       "kind": "pdf",
@@ -671,7 +671,7 @@
       "readable": true,
       "size_bytes": 40939,
       "slug": "3-day-family-trials",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "3 Day Family Trials",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/3%20Day%20Family%20Trials.pdf"
     },
@@ -778,7 +778,7 @@
       "readable": true,
       "size_bytes": 41708,
       "slug": "3-day-mva-trials",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "3 Day MVA Trials",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/3%20Day%20MVA%20Trials.pdf"
     },
@@ -822,7 +822,7 @@
       "readable": true,
       "size_bytes": 38387,
       "slug": "4-5-day-civil-trials",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "4-5 Day Civil Trials",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/4-5%20Day%20Civil%20Trials.pdf"
     },
@@ -867,7 +867,7 @@
         "2028-05-29"
       ],
       "dates_offered": 34,
-      "days_since_change": 5,
+      "days_since_change": 6,
       "earliest_date": "2027-03-30",
       "is_instruction": false,
       "kind": "pdf",
@@ -890,7 +890,7 @@
       "readable": true,
       "size_bytes": 40399,
       "slug": "4-5-day-family-trials",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "4-5 Day Family Trials",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/4-5%20Day%20Family%20Trials.pdf"
     },
@@ -952,7 +952,7 @@
       "readable": true,
       "size_bytes": 40780,
       "slug": "4-5-day-mva-trials",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "4-5 Day MVA Trials",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/4-5%20Day%20MVA%20Trials.pdf"
     },
@@ -976,19 +976,19 @@
       "readable": true,
       "size_bytes": 34826,
       "slug": "6-15-day-civil-trials",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "6-15 Day Civil Trials",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/6-15%20Day%20Civil%20Trials.pdf"
     },
     {
       "category": "6-15 Days, Family",
-      "court_last_modified": "Tue, 29 Dec 2026 18:03:31 GMT",
+      "court_last_modified": "Tue, 29 Dec 2026 18:03:41 GMT",
       "date_created": "2026-12-29T11:03",
       "dates": [
         "2028-04-10"
       ],
       "dates_offered": 1,
-      "days_since_change": 4,
+      "days_since_change": 5,
       "earliest_date": "2028-04-10",
       "is_instruction": false,
       "kind": "pdf",
@@ -1002,7 +1002,7 @@
       "readable": true,
       "size_bytes": 36814,
       "slug": "6-15-day-family-trials",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "6-15 Day Family Trials",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/6-15%20Day%20Family%20Trials.pdf"
     },
@@ -1049,13 +1049,13 @@
       "readable": true,
       "size_bytes": 40290,
       "slug": "6-15-day-mva-trials",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "6-15 Day MVA Trials",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/6-15%20Day%20MVA%20Trials.pdf"
     },
     {
       "category": "Bankruptcy Discharge, Civil",
-      "court_last_modified": "Tue, 29 Dec 2026 18:04:04 GMT",
+      "court_last_modified": "Tue, 29 Dec 2026 18:04:14 GMT",
       "date_created": "2026-12-29T11:04",
       "dates": [
         "2027-01-13",
@@ -1068,7 +1068,7 @@
         "2027-04-21"
       ],
       "dates_offered": 8,
-      "days_since_change": 20,
+      "days_since_change": 21,
       "earliest_date": "2027-01-13",
       "is_instruction": false,
       "kind": "pdf",
@@ -1082,7 +1082,7 @@
       "readable": true,
       "size_bytes": 50511,
       "slug": "bankruptcy-discharge",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "Bankruptcy Discharge",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Bankruptcy%20Discharge.pdf"
     },
@@ -1216,7 +1216,7 @@
       "readable": true,
       "size_bytes": 59199,
       "slug": "case-planning-conference-available-dates",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "Case Planning Conference Available Dates",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Case%20Planning%20Conference%20Available%20Dates.pdf"
     },
@@ -1240,7 +1240,7 @@
       "readable": true,
       "size_bytes": 35437,
       "slug": "civil-lengthy-chambers-available-dates",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "Civil Lengthy Chambers Available Dates",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Civil%20Lengthy%20Chambers%20Available%20Dates.pdf"
     },
@@ -1264,7 +1264,7 @@
       "readable": true,
       "size_bytes": 35587,
       "slug": "family-lengthy-chambers-available-dates",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "Family Lengthy Chambers Available Dates",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Family%20Lengthy%20Chambers%20Available%20Dates.pdf"
     },
@@ -1346,7 +1346,7 @@
         "2027-04-28"
       ],
       "dates_offered": 71,
-      "days_since_change": 0,
+      "days_since_change": 1,
       "earliest_date": "2027-01-05",
       "is_instruction": false,
       "kind": "pdf",
@@ -1360,13 +1360,13 @@
       "readable": true,
       "size_bytes": 61000,
       "slug": "judicial-case-conference-available-dates",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "Judicial Case Conference Available Dates",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Judicial%20Case%20Conference%20Available%20Dates.pdf"
     },
     {
       "category": "Registar, Civil",
-      "court_last_modified": "Tue, 29 Dec 2026 18:04:01 GMT",
+      "court_last_modified": "Tue, 29 Dec 2026 18:04:11 GMT",
       "date_created": "2026-12-29T11:04",
       "dates": [
         "2027-01-04",
@@ -1374,7 +1374,7 @@
         "2027-01-07"
       ],
       "dates_offered": 3,
-      "days_since_change": 4,
+      "days_since_change": 5,
       "earliest_date": "2027-01-04",
       "is_instruction": false,
       "kind": "pdf",
@@ -1388,7 +1388,7 @@
       "readable": true,
       "size_bytes": 33015,
       "slug": "one-day-over-registrar-dates",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "One Day & Over Registrar Dates",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/One%20Day%20&%20Over%20Registrar%20Dates.pdf"
     },
@@ -1415,7 +1415,7 @@
       "readable": true,
       "size_bytes": 54715,
       "slug": "pre-hearing-conference-available",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "Pre Hearing Conference Available",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Pre%20Hearing%20Conference%20Available.pdf"
     },
@@ -1556,7 +1556,7 @@
       "readable": true,
       "size_bytes": 51396,
       "slug": "pre-trial-conference-available-dates",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "Pre-Trial Conference Available Dates",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Pre-Trial%20Conference%20Available%20Dates.pdf"
     },
@@ -1615,7 +1615,7 @@
       "readable": true,
       "size_bytes": 50846,
       "slug": "registrar-available-dates",
-      "status": "UPDATED",
+      "status": "UNCHANGED",
       "title": "Registrar Available Dates",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Registrar%20Available%20Dates.pdf"
     },
@@ -1708,7 +1708,7 @@
       "readable": true,
       "size_bytes": 60919,
       "slug": "sca-available-dates",
-      "status": "UPDATED",
+      "status": "UNCHANGED",
       "title": "SCA Available Dates",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/SCA%20Available%20Dates.pdf"
     },
@@ -1815,16 +1815,16 @@
       "readable": true,
       "size_bytes": 60465,
       "slug": "trial-management-conference-available-dates",
-      "status": "REEXPORTED",
+      "status": "UNCHANGED",
       "title": "Trial Management Conference Available Dates",
       "url": "https://www.bccourts.ca/supreme_court/scheduling/lists/Vancouver/Trial%20Management%20Conference%20Available%20Dates.pdf"
     }
   ],
-  "generated_at": "2026-12-29T18:16:28+00:00",
+  "generated_at": "2026-12-29T18:47:50+00:00",
   "grid": {
     "as_at": "2026-12-29",
     "date_format": "YYYY-MM-DD",
-    "generated_at": "2026-12-29T18:16:28",
+    "generated_at": "2026-12-29T18:47:50",
     "grid": [
       {
         "cells": [
@@ -2042,12 +2042,10 @@
   "jurisdiction": "BC",
   "location_code": "VA",
   "location_name": "Vancouver",
-  "run_id": "20261229T181528Z",
+  "run_id": "20261229T184652Z",
   "source_url": "https://www.bccourts.ca/supreme_court/scheduling/index.aspx",
   "status_counts": {
-    "REEXPORTED": 24,
-    "UNCHANGED": 3,
-    "UPDATED": 2
+    "UNCHANGED": 29
   },
   "timezone": "America/Vancouver"
 }
